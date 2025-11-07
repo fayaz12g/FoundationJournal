@@ -9,9 +9,11 @@ import SwiftUI
 
 @main
 struct journAIApp: App {
+    @StateObject private var store = JournalStore.shared
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(store)
         }
     }
 }

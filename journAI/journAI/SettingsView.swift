@@ -20,6 +20,12 @@ struct SettingsView: View {
                     }
                 }
             }
+
+            Section(header: Text("Data")) {
+                Button("Export JSON") {
+                    // Placeholder: implement export using FileDocument/UIActivityViewController
+                }
+            }
         }
         .navigationTitle("Settings")
     }
